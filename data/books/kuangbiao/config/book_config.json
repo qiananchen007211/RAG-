@@ -1,0 +1,212 @@
+{
+  "generic_mode": true,
+  "chapter_patterns": [
+    "(?m)^(序|楔子|尾声|番外|后记)\\s*$",
+    "(?m)^第[一二三四五六七八九十百零\\\\d]+[章回节幕集卷][^\\\\n]*$"
+  ],
+  "generic_relation_types": [
+    "IDENTITY",
+    "KINSHIP",
+    "FRIEND",
+    "ENEMY",
+    "ALLY",
+    "SUBORDINATE",
+    "MENTOR",
+    "ROMANTIC",
+    "SUSPECTS",
+    "INVESTIGATES",
+    "BETRAYS",
+    "COOPERATES",
+    "CO_OCCURS"
+  ],
+  "story_time_strategy": "chapter_ratio",
+  "story_time_boundaries": [
+    {
+      "phase": 1,
+      "max_ratio": 0.34,
+      "max_progress": 12,
+      "anchor": "phase_1"
+    },
+    {
+      "phase": 2,
+      "max_ratio": 0.67,
+      "max_progress": 26,
+      "anchor": "phase_2"
+    },
+    {
+      "phase": 3,
+      "max_ratio": 1.0,
+      "max_progress": 39,
+      "anchor": "phase_3"
+    }
+  ],
+  "flashback_markers": [
+    "回到从前",
+    "那一年",
+    "往事",
+    "当年",
+    "曾经",
+    "昔日",
+    "回忆起"
+  ],
+  "forward_markers": [
+    "多年后",
+    "后来",
+    "后来才",
+    "随后",
+    "次日",
+    "不久后",
+    "此后"
+  ],
+  "future_query_markers": [
+    "后来",
+    "后面",
+    "之后",
+    "最后",
+    "最终",
+    "结局",
+    "未来",
+    "后续",
+    "后来会不会",
+    "后面会不会"
+  ],
+  "relation_extraction_rules": [
+    "identity",
+    "co_occurs",
+    "interaction_keywords"
+  ],
+  "negation_markers": [
+    "不是",
+    "并非",
+    "并不是",
+    "没有",
+    "并没有",
+    "并未",
+    "未曾",
+    "毫无",
+    "无意"
+  ],
+  "speculative_markers": [
+    "如果",
+    "假如",
+    "要是",
+    "可能",
+    "也许",
+    "或许",
+    "似乎",
+    "仿佛",
+    "据说",
+    "传闻",
+    "传言",
+    "谣言"
+  ],
+  "conflict_markers": [
+    "误会",
+    "假装",
+    "伪装",
+    "冒充",
+    "表面上",
+    "看似"
+  ],
+  "directional_relations": [
+    "BETRAYS",
+    "SUSPECTS",
+    "INVESTIGATES",
+    "MENTOR",
+    "SUBORDINATE"
+  ],
+  "passive_voice_markers": [
+    "被",
+    "遭",
+    "受"
+  ],
+  "relation_keywords": {
+    "KINSHIP": [
+      "父亲",
+      "母亲",
+      "儿子",
+      "女儿",
+      "兄弟",
+      "姐妹",
+      "妻子",
+      "丈夫",
+      "家人"
+    ],
+    "MENTOR": [
+      "师父",
+      "老师",
+      "徒弟",
+      "带着学",
+      "传授",
+      "教导"
+    ],
+    "SUBORDINATE": [
+      "手下",
+      "下属",
+      "跟着",
+      "听命于",
+      "归属",
+      "部下"
+    ],
+    "COOPERATES": [
+      "合作",
+      "联手",
+      "一起",
+      "协助",
+      "帮忙",
+      "支持",
+      "配合"
+    ],
+    "ALLY": [
+      "同盟",
+      "盟友",
+      "站在一边",
+      "同一阵线",
+      "结盟"
+    ],
+    "ENEMY": [
+      "敌对",
+      "反目",
+      "冲突",
+      "争执",
+      "威胁",
+      "追杀",
+      "对立"
+    ],
+    "FRIEND": [
+      "朋友",
+      "兄弟伙",
+      "挚友",
+      "交情",
+      "友好"
+    ],
+    "BETRAYS": [
+      "背叛",
+      "出卖",
+      "反咬",
+      "倒戈"
+    ],
+    "SUSPECTS": [
+      "怀疑",
+      "猜疑",
+      "质疑"
+    ],
+    "INVESTIGATES": [
+      "调查",
+      "盯上",
+      "追查",
+      "审问",
+      "侦查"
+    ],
+    "ROMANTIC": [
+      "喜欢",
+      "爱上",
+      "恋人",
+      "情感",
+      "表白",
+      "暧昧"
+    ]
+  },
+  "co_occurs_window": 3,
+  "relation_pair_window": 24
+}

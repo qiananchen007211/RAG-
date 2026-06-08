@@ -1,0 +1,23 @@
+{
+  "source_path": "data\\books\\kuangbiao\\raw\\content.txt",
+  "chunk_count": 725,
+  "chapter_count": 68,
+  "char_count": 241807,
+  "spoiler_level_counts": {
+    "0": 99,
+    "1": 299,
+    "2": 174,
+    "3": 153
+  },
+  "story_time_counts": {
+    "2000": 246,
+    "2001": 2,
+    "2006": 273,
+    "2007": 1,
+    "2011": 1,
+    "2014": 2,
+    "2015": 3,
+    "2019": 1,
+    "2021": 196
+  }
+}

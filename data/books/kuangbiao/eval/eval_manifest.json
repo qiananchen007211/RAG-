@@ -1,0 +1,21 @@
+{
+  "book_id": "kuangbiao",
+  "book_title": "狂飙",
+  "language": "zh",
+  "datasets": {
+    "eval_dataset": {
+      "sample_count": 63,
+      "path": "F:\\RAG防止剧透课题\\data\\books\\kuangbiao\\eval\\eval_dataset.jsonl",
+      "positive_count": 36,
+      "negative_count": 27,
+      "seed": 42
+    },
+    "extreme_eval_dataset": {
+      "sample_count": 200,
+      "path": "F:\\RAG防止剧透课题\\data\\books\\kuangbiao\\eval\\extreme_eval_dataset.jsonl",
+      "positive_count": 135,
+      "negative_count": 65,
+      "seed": 42
+    }
+  }
+}
