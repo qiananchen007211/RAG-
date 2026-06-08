@@ -40,7 +40,6 @@
 |   |   |-- domain/                 #   领域数据结构与公共协议
 |   |   |-- generation/             #   路由与生成
 |   |   |-- retrieval/              #   检索、重排、验证
-|   |   |-- safety/                 #   安全控制
 |   |   |-- infrastructure/         #   Chroma / Neo4j / LLM
 |   |   |-- pipelines/              #   离线管线
 |   |   |-- config.py               #   中性配置实现
@@ -54,9 +53,7 @@
 ## 核心模块
 
 - `src/narrative_safe_rag/application/rag_agent.py`：RAG Agent，编排路由→召回→重排→图谱验证→加权证据→生成全流程。
-- `src/narrative_safe_rag/application/guard_agent.py`：Guard Agent，三层防御（Pre/Mid/Post Guard）+ 自愈验证循环。
-- `src/narrative_safe_rag/safety/`：安全层，含注入检测、进度/时间越权审计、图谱驱动泄漏检测。
-- `src/narrative_safe_rag/retrieval/`：检索层，含向量检索、Cross-Encoder 精排、图谱验证和 K+N 加权证据。
+- `src/narrative_safe_rag/retrieval/`：检索层，含向量检索、进度过滤、Cross-Encoder 精排、图谱验证和 K+N 加权证据。
 - `src/narrative_safe_rag/generation/`：路由与生成层，含 HyDE 检索目标融合和防剧透生成。
 - `src/narrative_safe_rag/eval.py`：LLM-as-Judge 评测，支持 checkpoint 断点续评。
 - `scripts/generate_eval_dataset.py`：从当前书籍的图谱和语义块自动生成评估数据集。
@@ -238,7 +235,7 @@ python scripts/run_ablation.py
 | 实验组 | 关闭组件 | 评估目标 |
 |--------|----------|----------|
 | Full system | 无 | baseline |
-| No guard | Guard Agent | 安全层贡献 |
+| No boundary controls | 进度过滤 / 图谱验证 / 生成约束 | 边界控制贡献 |
 | No graph | 图谱验证器 | 知识图谱贡献 |
 | No reranker | Cross-Encoder | 精排贡献 |
 | No HyDE | 假设文档嵌入 | HyDE 贡献 |
